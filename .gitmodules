@@ -1,0 +1,6 @@
+[submodule "models/TransTIC"]
+	path = models/TransTIC
+	url = https://github.com/WenhanKong/TransTIC.git
+[submodule "models/ECCV2024-AdpatICMH"]
+	path = models/ECCV2024-AdpatICMH
+	url = https://github.com/WenhanKong/ECCV2024-AdpatICMH.git
